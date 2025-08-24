@@ -1,0 +1,16 @@
+import random
+
+def generate_random_sentence():
+    subjects = ["I", "You", "He", "She", "They"]
+    verbs = ["run", "jump", "play", "sing", "dance"]
+    objects = ["ball", "guitar", "book", "movie", "computer"]
+
+    subject = random.choice(subjects)
+    verb = random.choice(verbs)
+    object = random.choice(objects)
+
+    sentence = f"{subject} {verb} with {object}."
+    return sentence
+
+for _ in range(10):
+    print(generate_random_sentence())
